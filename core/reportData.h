@@ -1,7 +1,14 @@
 #ifndef REPORT_DATA_H
 #define REPORT_DATA_H
 
+#include "elements/reportElement.h"
+#include "elements/imageElement.h"
+#include "elements/codeElement.h"
+
 #include <iostream>
+#include <memory>
+#include <string>
+#include <vector>
 
 using namespace std;
 
@@ -14,7 +21,7 @@ struct ReportData {
 	vector<ImageElement> umlDiagrams;
 	vector<CodeElement> sourceCode;
 
-	vector<std::unique_ptr<ReportElement>> results;
+	vector<unique_ptr<ReportElement>> results;
 
 	string conclusion;
 };
