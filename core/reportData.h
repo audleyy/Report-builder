@@ -12,20 +12,6 @@
 
 using namespace std;
 
-struct ReportData {
-	TitlePageData titlePage;
-
-	string goal;
-	string assignment;
-
-	vector<ImageElement> umlDiagrams;
-	vector<CodeElement> sourceCode;
-
-	vector<unique_ptr<ReportElement>> results;
-
-	string conclusion;
-};
-
 struct TitlePageData {
 	string university;
 	string faculty;
@@ -45,5 +31,18 @@ struct TitlePageData {
 	int variantNumber;
 };
 
+struct ReportData {
+	TitlePageData titlePage;
+
+	string goal;
+	string assignment;
+
+	vector<ImageElement> umlDiagrams;
+	vector<CodeElement> sourceCode;
+
+	vector<unique_ptr<ReportElement>> results;
+
+	string conclusion;
+};
 
 #endif

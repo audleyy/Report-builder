@@ -2,9 +2,10 @@
 #define IMAGE_ELEMENT_H
 
 #include "reportElement.h"
-#include "htmlUtils.h"
+#include "core/htmlUtils.h"
 
 #include <filesystem>
+#include <sstream>
 #include <string>
 #include <fstream>
 #include <stdexcept>

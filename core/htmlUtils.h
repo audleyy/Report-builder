@@ -5,7 +5,7 @@
 
 using namespace std;
 
-string escapeHtml(const string& text) {
+inline string escapeHtml(const string& text) {
 	string result;
 	result.reserve(text.size());
 
@@ -35,7 +35,7 @@ string escapeHtml(const string& text) {
 	return result;
 }
 
-string encodeBase64(const string& bytes) {
+inline string encodeBase64(const string& bytes) {
   const string alphabet =
     "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     "abcdefghijklmnopqrstuvwxyz"
